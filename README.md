@@ -167,20 +167,6 @@ The design was compiled and simulated, and the functionality was verified using 
 ### Output
 ![D and T Flip-Flop Waveform](output_waveform.png)
 
-**Simulation Terminal Output:**
-```text
-Time=0 rst=1 clk=0 | D=0 Qd=0 | T=0 Qt=0
-Time=15 rst=0 clk=1 | D=1 Qd=1 | T=1 Qt=1
-Time=25 rst=0 clk=1 | D=0 Qd=0 | T=1 Qt=0
-Time=35 rst=0 clk=1 | D=1 Qd=1 | T=0 Qt=0
-Time=45 rst=0 clk=1 | D=0 Qd=0 | T=0 Qt=0
-Time=55 rst=0 clk=1 | D=1 Qd=1 | T=1 Qt=1
-Time=65 rst=0 clk=1 | D=1 Qd=1 | T=1 Qt=0
-Time=70 rst=1 clk=0 | D=1 Qd=0 | T=1 Qt=0
-Time=85 rst=0 clk=1 | D=1 Qd=1 | T=1 Qt=1
-Time=95 rst=0 clk=1 | D=1 Qd=1 | T=1 Qt=0
-```
-
 ### Viva-Voce Questions
 - What is the difference between a latch and a flip-flop?
 - Why is the D flip-flop also called a 'delay' element?
